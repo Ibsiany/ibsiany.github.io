@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ibsiany Jogos</title>
+  <meta name="description" content="Jogos casuais para celular desenvolvidos por Ibsiany." />
+  <style>
+    :root {
+      --bg: #eef6fb;
+      --surface: #ffffff;
+      --text: #1d2a33;
+      --muted: #5b6b76;
+      --primary: #2f7de1;
+      --border: #d6e4ee;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 48px 0 64px;
+    }
+    h1 { margin: 0 0 4px; font-size: 2rem; }
+    header p { margin: 0; color: var(--muted); }
+    .games { display: grid; gap: 16px; margin-top: 32px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 24px;
+    }
+    .card h2 { margin: 0 0 6px; font-size: 1.25rem; }
+    .card p { margin: 0 0 12px; color: var(--muted); }
+    .links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    a { color: var(--primary); }
+    footer {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ibsiany Jogos</h1>
+      <p>Jogos casuais para celular.</p>
+    </header>
+
+    <section class="games">
+      <article class="card">
+        <h2>Teleférico das Cores</h2>
+        <p>Leve as pessoinhas de cada cor até a gôndola certa do teleférico antes que a estação lote.</p>
+        <div class="links">
+          <a href="teleferico-das-cores/privacidade/">Política de Privacidade</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>CodeBreaker</h2>
+        <p>Descubra a senha secreta usando lógica e dedução.</p>
+        <div class="links">
+          <a href="https://adivinhe-a-senha.com.br/" target="_blank" rel="noopener noreferrer">Site do jogo</a>
+          <a href="https://ibsiany.github.io/code-breaker-privacy/" target="_blank" rel="noopener noreferrer">Política de Privacidade</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      Contato: <a href="mailto:ibsiany@gmail.com">ibsiany@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
